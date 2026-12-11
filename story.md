@@ -1,7 +1,7 @@
 # Quantum Foresight: the whole record in one file
 
 > Quantum Foresight is the SAMI Consulting quantum advisory and strategic foresight practice. It covers the full quantum landscape (sensing, communications, computing), not only security.
-> Built 2026-11-11. Under 48000 characters so it can be read in one fetch. Map: llms.txt. Evidence: texts/works.md. A source [id] is at texts/<id>.md.
+> Built 2026-12-11. Under 48000 characters so it can be read in one fetch. Map: llms.txt. Evidence: texts/works.md. A source [id] is at texts/<id>.md.
 
 ## 2021
 

@@ -1,6 +1,6 @@
 # Quantum Foresight archive (quantum-foresight.com)
 
-> The map of Quantum Foresight archive (quantum-foresight.com) for AI agents and other programs. Subject: Quantum Foresight. Built 2026-11-11.
+> The map of Quantum Foresight archive (quantum-foresight.com) for AI agents and other programs. Subject: Quantum Foresight. Built 2026-12-11.
 
 Quantum Foresight is the SAMI Consulting quantum advisory and strategic foresight practice. It covers the full quantum landscape (sensing, communications, computing), not only security.
 
